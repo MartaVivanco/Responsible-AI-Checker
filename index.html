@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Responsible AI Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Responsible AI Checker</h1>
+<p>Check an AI answer before you use it at work. Answer each question honestly.</p>
+
+<label><input type="checkbox" class="check"> I verified the facts with a trusted source.</label>
+<label><input type="checkbox" class="check"> The answer has no private or personal information.</label>
+<label><input type="checkbox" class="check"> The answer does not show bias against any person or group.</label>
+<label><input type="checkbox" class="check"> The links and sources in the answer are real.</label>
+<label><input type="checkbox" class="check"> I understand the answer and can explain it in my own words.</label>
+<label><input type="checkbox" class="check"> Using this answer is safe and allowed at my job.</label>
+
+<button onclick="checkResult()">Check my result</button>
+<p id="result"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
